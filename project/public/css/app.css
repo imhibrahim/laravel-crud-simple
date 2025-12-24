@@ -1,0 +1,123 @@
+/* Importing Google Font (Poppins) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+/* Basic Reset and Font Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Clean Gradient Background */
+    background: linear-gradient(135deg, #f0f4f8 0%, #e0e7ee 100%);
+    color: #333;
+    text-align: center;
+}
+
+/* Main Container Styling */
+.welcome-container {
+    width: 90%;
+    max-width: 600px; /* Limiting width for better focus */
+    padding: 40px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Header/Logo Styling */
+header h1 {
+    font-size: 1.5em;
+    color: #007bff; /* Primary Blue Color */
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+/* Content Box Styling */
+.main-title {
+    font-size: 2.5em;
+    font-weight: 800;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 1.1em;
+    color: #7f8c8d;
+    margin-bottom: 40px;
+}
+
+/* Button Group Styling */
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Space between buttons */
+    margin-top: 30px;
+}
+
+/* Base Button Style */
+.btn {
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 50px; /* Very rounded pill shape */
+    font-weight: 600;
+    font-size: 1.05em;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    min-width: 150px; /* Ensuring buttons are wide enough */
+}
+
+/* Primary Button (Register) */
+.btn-register {
+    background-color: #007bff; /* Bright Blue */
+    color: white;
+    border: 2px solid #007bff;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);
+}
+
+.btn-register:hover {
+    background-color: #0056b3; /* Darker Blue on hover */
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.6);
+    transform: translateY(-2px);
+}
+
+/* Secondary Button (Login) */
+.btn-login {
+    background-color: white;
+    color: #007bff;
+    border: 2px solid #007bff;
+}
+
+.btn-login:hover {
+    background-color: #f0f4f8; /* Light background on hover */
+    color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* Responsive Design for smaller screens */
+@media (max-width: 500px) {
+    .main-title {
+        font-size: 1.8em;
+    }
+
+    .tagline {
+        font-size: 1em;
+    }
+
+    .button-group {
+        flex-direction: column; /* Stack buttons vertically */
+        gap: 15px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
+.myhead{
+    color: green;
+}
